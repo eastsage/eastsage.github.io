@@ -11,8 +11,8 @@ HTML 파일을 만들어서 전달하면 끝인 줄 알았습니다. 그런데 �
 한국관광공사 ‘대한민국 구석구석’에서 스탬프투어 페이지와 전국 100컷 챌린지를 개발하면서 겪은 일입니다. 스탬프투어 때는 **제 코드가 대체 어디에 들어가는지**부터 찾았고, 다음 작업에서는 **같은 페이지 안에서 위치를 확인하고 사진까지 찍어야** 했습니다.
 
 <figure>
-  <a href="https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=23bb2fc5-d8ba-44bf-af24-3c9c48aa5898"><img src="https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&amp;id=0b9bc609-eadf-4430-95fc-412e65914f28" alt="스탬프투어 페이지에 쓰인 일러스트" loading="lazy" style="display:block;width:100%;"></a>
-  <figcaption>출처: 대한민국 구석구석. 스탬프투어 페이지에 쓰인 일러스트 <a href="https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=23bb2fc5-d8ba-44bf-af24-3c9c48aa5898">공식 페이지 보기</a></figcaption>
+  <a href="https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=23bb2fc5-d8ba-44bf-af24-3c9c48aa5898" target="_blank" rel="noopener noreferrer"><img src="https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&amp;id=0b9bc609-eadf-4430-95fc-412e65914f28" alt="스탬프투어 페이지에 쓰인 일러스트" loading="lazy" style="display:block;width:100%;"></a>
+  <figcaption>출처: 대한민국 구석구석. 스탬프투어 페이지에 쓰인 일러스트 <a href="https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=23bb2fc5-d8ba-44bf-af24-3c9c48aa5898" target="_blank" rel="noopener noreferrer">공식 페이지 보기</a></figcaption>
 </figure>
 
 ## 배포하고 나서야 알게 된 것
@@ -34,8 +34,8 @@ HTML 파일을 만들어서 전달하면 끝인 줄 알았습니다. 그런데 �
 ## GPS로 촬영을 제한하면 현장 참여를 확인할 수 있을까?
 
 <figure>
-  <a href="https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=b23bc20c-e082-4f75-a87a-86dd8f8eb942"><img src="https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&amp;id=28b76c58-eca1-4c6a-956a-1cf97f06ee78&amp;v=69c621176288-202610070001" alt="공식 이벤트 안내 이미지 상단. 촬영창 화면은 아닙니다." loading="lazy" style="display:block;width:100%;aspect-ratio: 3 / 1; object-fit: cover; object-position: top;"></a>
-  <figcaption>출처: 대한민국 구석구석. 공식 이벤트 안내 이미지 상단. 촬영창 화면은 아닙니다. <a href="https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=b23bc20c-e082-4f75-a87a-86dd8f8eb942">공식 페이지 보기</a></figcaption>
+  <a href="https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=b23bc20c-e082-4f75-a87a-86dd8f8eb942" target="_blank" rel="noopener noreferrer"><img src="https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&amp;id=28b76c58-eca1-4c6a-956a-1cf97f06ee78&amp;v=69c621176288-202610070001" alt="공식 이벤트 안내 이미지 상단. 촬영창 화면은 아닙니다." loading="lazy" style="display:block;width:100%;aspect-ratio: 3 / 1; object-fit: cover; object-position: top;"></a>
+  <figcaption>출처: 대한민국 구석구석. 공식 이벤트 안내 이미지 상단. 촬영창 화면은 아닙니다. <a href="https://korean.visitkorea.or.kr/detail/event_detail.do?cotid=b23bc20c-e082-4f75-a87a-86dd8f8eb942" target="_blank" rel="noopener noreferrer">공식 페이지 보기</a></figcaption>
 </figure>
 
 전국 100컷 챌린지 때는 플랫폼에 접근할 수 있는 계정을 받아서 적용 환경을 확인하기가 훨씬 수월했습니다. 대신 이번에는 다른 고민이 있었습니다. QR로 들어온 참가자가 웹 카메라로 프레임 사진을 찍는데, **실제로 그 장소 근처에 있는 사람만 촬영할 수 있어야** 했습니다.
